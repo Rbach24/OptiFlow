@@ -149,7 +149,7 @@ export function BookingSection() {
                     {submitError}
                   </div>
                 )}
-                
+
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
                     <Label htmlFor="name">Full Name *</Label>
